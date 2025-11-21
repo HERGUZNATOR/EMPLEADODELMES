@@ -1,0 +1,5 @@
+{
+  "name": "Empleado del Mes AI",
+  "description": "Una aplicación inteligente que utiliza Google Gemini para analizar logros y seleccionar al empleado del mes basado en méritos, mostrando métricas y justificaciones detalladas.",
+  "requestFramePermissions": []
+}
